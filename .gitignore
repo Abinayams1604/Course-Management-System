@@ -2,4 +2,4 @@ target/
 *.class
 *.log
 .idea/
-*.iml
+*.imltarget/
